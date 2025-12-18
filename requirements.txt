@@ -1,0 +1,11 @@
+# Python dependencies for Dynamic Pricing Engine
+# Install with: pip install -r requirements.txt
+
+# Google Generative AI SDK (Gemini)
+google-generativeai>=0.3.0
+
+# Optional: Firebase Admin SDK (if using Firestore from Python)
+# firebase-admin>=6.0.0
+
+# Note: Motia handles Python package installation automatically
+# This file is provided for manual installation or CI/CD pipelines
